@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jayesh Patil | Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Top Scroll Progress -->
+  <div id="progressBar">
+    <div id="progress"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">Frontend Hoster<span>.</span></a>
+
+      <nav class="nav-links">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#experience">Internships</a>
+        <a class="nav-link" href="#certificates">Certificates</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-btn" id="themeToggle" title="Toggle theme">
+          <span id="themeIcon">🌙</span>
+        </button>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a class="m-link" href="#home">Home</a>
+      <a class="m-link" href="#about">About</a>
+      <a class="m-link" href="#skills">Skills</a>
+      <a class="m-link" href="#projects">Projects</a>
+      <a class="m-link" href="#experience">Internships</a>
+      <a class="m-link" href="#certificates">Certificates</a>
+      <a class="m-link" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+
+      <div class="hero-left reveal">
+        <p class="badge">👋 Hello, I’m</p>
+        <h1>Jayesh Patil</h1>
+
+        <h2 class="typing-line">
+          <span id="typing"></span><span class="cursor">|</span>
+        </h2>
+
+        <p class="hero-desc">
+            I’m a Computer Science graduate who completed my B.Sc. in May 2026
+            from KES Pratap College, Amalner.
+            <br>
+            Currently pursuing MCA under Savitribai Phule Pune University (SPPU).
+            <br>
+            I’m passionate about building modern, responsive, and interactive
+            web applications using HTML, CSS, JavaScript, and React.
+            <br>
+            I also have practical experience with Python, Flask, AI concepts,
+            and backend development through academic projects and internships.
+            <br>
+            I enjoy solving problems, learning new technologies, and turning
+            ideas into practical software solutions.
+            <br>
+            My goal is to become a skilled Full-Stack Developer and build
+            meaningful real-world applications.
+        </p>
+
+        <div class="hero-btns">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn outline" href="assets/Jayesh_Resume (1).pdf" download>
+            Download Resume ⬇️
+          </a>
+        </div>
+
+        <div class="socials">
+          <a href="https://github.com/patiljayesh1808-coder" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/jayesh-patil-35b5802b5" target="_blank">LinkedIn</a>
+          <a href="mailto:patiljayesh1808@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="hero-img-card">
+          <img src="assets/DSC_0058.JPG" alt="Jayesh Patil Photo" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container reveal">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">
+        A quick introduction about who I am and what I’m working towards.
+      </p>
+
+      <div class="about-grid">
+        <div class="about-photo">
+          <img src="assets/DSC_7556.JPG.jpeg" alt="Jayesh working" />
+        </div>
+
+        <div class="about-text">
+            <p>
+              I’m Jayesh Patil, a Computer Science graduate who completed my
+              B.Sc. in Computer Science from KES Pratap College, Amalner in May 2026.
+              I have recently started my MCA journey under Savitribai Phule Pune University (SPPU).
+            </p>
+
+            <p>
+              I’m passionate about software and web development, with a strong interest
+              in building clean, responsive, and interactive web applications using
+              HTML, CSS, JavaScript, and React. I also have experience working with
+              Python and Flask through academic and personal projects.
+            </p>
+
+            <p>
+              During my internships as an AI Intern and Python Developer Intern,
+              I gained practical experience in Python programming, AI concepts,
+              problem-solving, data handling, and developing real-world solutions.
+            </p>
+
+            <p>
+              Currently, I’m expanding my technical knowledge through my MCA studies
+              while improving my development skills and working on practical projects.
+              My goal is to become a skilled Full-Stack Developer and contribute to
+              meaningful software products.
+            </p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <h4>Email</h4>
+              <p>patiljayesh1808@gmail.com</p>
+            </div>
+            <div class="info-card">
+              <h4>Phone</h4>
+              <p>+91 9421519061</p>
+            </div>
+            <div class="info-card">
+              <h4>Education</h4>
+              <p>MCA – SPPU</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container reveal">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">My technical stack and what I use in projects.</p>
+
+      <div class="skills-grid">
+        <div class="skill-card" data-level="80">
+          <h3>JavaScript</h3>
+          <div class="bar"><span></span></div>
+          <p>Frontend interactivity + DOM projects.</p>
+        </div>
+
+        <div class="skill-card" data-level="75">
+          <h3>React</h3>
+          <div class="bar"><span></span></div>
+          <p>Component-based UI and reusable design.</p>
+        </div>
+
+        <div class="skill-card" data-level="85">
+          <h3>HTML + CSS</h3>
+          <div class="bar"><span></span></div>
+          <p>Responsive UI, animations, layouts.</p>
+        </div>
+
+        <div class="skill-card" data-level="70">
+          <h3>Python</h3>
+          <div class="bar"><span></span></div>
+          <p>Automation, scripting, and Flask projects.</p>
+        </div>
+
+        <div class="skill-card" data-level="65">
+          <h3>MySQL</h3>
+          <div class="bar"><span></span></div>
+          <p>Database basics, queries, integration.</p>
+        </div>
+
+        <div class="skill-card" data-level="60">
+          <h3>Java / C++</h3>
+          <div class="bar"><span></span></div>
+          <p>Programming fundamentals + DSA basics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container reveal">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">Some of my best work and learning projects.</p>
+
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <h3>Report Card Generation System</h3>
+          <p>
+            A college-level report card generator that creates student results automatically.
+            Includes clean UI, data processing, and report generation features.
+          </p>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Flask</span>
+          </div>
+          <a class="btn small" target="_blank"
+             href="https://github.com/patiljayesh1808-coder/Report-Generation-">
+            View on GitHub →
+          </a>
+        </div>
+
+        <div class="project-card">
+          <h3>Expense Tracker System</h3>
+          <p>
+            A console-based Python application to track daily expenses, categorize spending,
+            analyze data, and generate reports for better money management.
+          </p>
+          <div class="tags">
+            <span>Python</span>
+          </div>
+          <a class="btn small" target="_blank"
+             href="https://github.com/patiljayesh1808-coder/expense-tracker-python">
+            View on GitHub →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container reveal">
+      <h2 class="section-title">Internships</h2>
+      <p class="section-subtitle">Real-world learning and practical exposure.</p>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>AI Intern — Naviotech Solution Pvt. Ltd</h3>
+            <p class="time">3 Months</p>
+            <ul>
+              <li>Learned AI fundamentals and real-world applications.</li>
+              <li>Assisted in data analysis, model experimentation, and debugging tasks.</li>
+              <li>Explored use cases of AI under mentor guidance and improved analytical thinking.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Python Developer Intern — Agnerya</h3>
+            <p class="time">4 Weeks</p>
+            <ul>
+              <li>Worked on Python tasks to improve logic and problem-solving skills.</li>
+              <li>Created small automation scripts and handled structured data.</li>
+              <li>Improved clean coding practices and debugging ability.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="section">
+    <div class="container reveal">
+      <h2 class="section-title">Certificates</h2>
+      <p class="section-subtitle">A few certifications I completed recently.</p>
+
+      <div class="cert-list">
+
+        <div class="cert-card">
+          <div>
+            <h3>Accenture Developer & Technology Job Simulation</h3>
+            <p>Virtual job simulation certificate.</p>
+          </div>
+          <button class="btn small view-cert"
+                  data-type="pdf"
+                  data-file="assets/accenture-certificate.pdf">
+            View Certificate
+          </button>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <h3>Databricks - Generative AI (Getting Started)</h3>
+            <p>Learned basics of Databricks & Generative AI tools.</p>
+          </div>
+          <button class="btn small view-cert"
+                  data-type="pdf"
+                  data-file="assets/gen-ai-certificate.pdf">
+            View Certificate
+          </button>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <h3>Agneyra - Python Programming Internship</h3>
+            <p>Python intern certificate with hands-on project implementation.</p>
+          </div>
+
+          <button class="btn small view-cert"
+                  data-type="pdf"
+                  data-file="assets/agnerya-python-intern.pdf">
+            View Certificate
+          </button>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <h3>Artificial Intelligence Internship Training Certificate</h3>
+            <p>Certificate of completion in Artificial Intelligence Training (Dec 2025 – Jan 2026).</p>
+          </div>
+
+          <button class="btn small view-cert"
+                  data-type="pdf"
+                  data-file="assets/ai-internship-certificate.pdf">
+            View Certificate
+          </button>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificate Modal -->
+  <div class="cert-modal" id="certModal" aria-hidden="true">
+    <div class="cert-modal-content">
+      <button class="close-btn" id="closeCert">✖</button>
+      <div id="certViewer"></div>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container reveal">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-subtitle">
+        Want to work together or have a question? Send me a message.
+      </p>
+
+      <div class="contact-grid">
+
+        <div class="contact-card">
+          <h3>Contact Info</h3>
+          <p><b>Email:</b> <a href="mailto:patiljayesh1808@gmail.com">patiljayesh1808@gmail.com</a></p>
+          <p><b>Phone:</b> <a href="tel:+919421519061">+91 9421519061</a></p>
+          <p><b>GitHub:</b> <a target="_blank" href="https://github.com/patiljayesh1808-coder">Open Profile</a></p>
+          <p><b>LinkedIn:</b> <a target="_blank" href="https://www.linkedin.com/in/jayesh-patil-35b5802b5">Open Profile</a></p>
+        </div>
+
+        <form class="form-card" id="contactForm">
+          <h3>Send Message</h3>
+
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+
+          <button type="submit" class="btn primary">Send Message</button>
+          <p id="formMsg"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Jayesh Patil | Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="toTop">↑</button>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
