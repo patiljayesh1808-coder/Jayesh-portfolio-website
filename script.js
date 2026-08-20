@@ -52,10 +52,9 @@ const typingEl = $("#typing");
 
 const words = [
   "Frontend Developer",
-  "React Learner",
   "Python Programmer",
   "Full-Stack Aspirant",
-  "TY BSc (CS) Student"
+  "MCA Student"
 ];
 
 let w = 0;
